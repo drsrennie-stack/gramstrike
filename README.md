@@ -24,7 +24,7 @@ Principles of Microbiology review game. It is a copy of Vital Strike (drsrennie-
 
 1. Make a new GitHub repo named `gram-strike` and upload everything in this folder.
 2. Settings, Pages, deploy from the main branch.
-3. The address is `https://drsrennie-stack.github.io/gram-strike/`. The link preview tags in index.html already point there. If you use a different repo name, change `og:url` and `og:image`.
+3. The address is `https://drsrennie-stack.github.io/gramstrike/`. The link preview tags in index.html already point there. If you use a different repo name, change `og:url` and `og:image`.
 4. Kajabi: use the Vital Strike iframe code with the new address and the ID `gram-strike`.
 
 ## Shared with Vital Strike
