@@ -3,7 +3,7 @@ const path=require("path");const [dir,out]=process.argv.slice(2).map(p=>path.res
 global.window={};require(dir+"/micro-question-bank.js");require(dir+"/micro-competencies.js");
 /* backfill cards (written for the game, reviewed) live in ../source/backfill/backfill-XX.json */
 const fs=require("fs");const bfDir=dir+"/source/backfill";const BF={};
-if(fs.existsSync(bfDir)) fs.readdirSync(bfDir).filter(f=>/^backfill-\d\d\.json$/.test(f)).forEach(f=>JSON.parse(fs.readFileSync(bfDir+"/"+f,"utf8")).competencies.forEach(c=>{BF[c.competencyId]=(BF[c.competencyId]||[]).concat(c.cards);}));
+if(fs.existsSync(bfDir)) fs.readdirSync(bfDir).filter(f=>/^backfill2?-\d\d\.json$/.test(f)).forEach(f=>JSON.parse(fs.readFileSync(bfDir+"/"+f,"utf8")).competencies.forEach(c=>{BF[c.competencyId]=(BF[c.competencyId]||[]).concat(c.cards);}));
 const comps={};window.MICRO_COMPETENCIES.forEach(c=>comps[c.id]=c);
 const mods={};window.MICRO_MODULES.forEach(m=>mods[m.n]=m.title);
 const TAG={scc:"Solano only",arc:"ARC only",both:""};

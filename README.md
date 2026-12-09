@@ -7,7 +7,7 @@ Principles of Microbiology review game. It is a copy of Vital Strike (drsrennie-
 | File | What it does |
 |---|---|
 | index.html | The game |
-| gram-strike-card-bank.js | 1,003 questions, 156 competencies, 18 modules (Solano BIOL 014 + ARC BIOL 440 combined) |
+| gram-strike-card-bank.js | 1,801 questions, 156 competencies, 18 modules (Solano BIOL 014 + ARC BIOL 440 combined) |
 | cinematic.js | Battle scenes (same as Vital Strike, relabeled) |
 | ships/ | Ship pictures for the battle scenes |
 | gram-strike-theme.mp3 | Theme music (the Vital Strike track) |
